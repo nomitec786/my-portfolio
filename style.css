@@ -1,0 +1,3 @@
+body { font-family: Arial, sans-serif; background: #142f5c; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+.card { background: white; color: #222; padding: 40px; border-radius: 12px; text-align: center; margin: 16px; }
+button { background: #a67c1e; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; }
